@@ -10,7 +10,7 @@ const SECURITY_HEADERS: Record<string, string> = {
   'Strict-Transport-Security': 'max-age=63072000; includeSubDomains; preload',
 };
 
-const PUBLIC_ROUTES = new Set(['/login', '/register', '/forgot-password']);
+const PUBLIC_ROUTES = new Set(['/','/login', '/register', '/forgot-password']);
 function isPublicRoute(pathname: string) {
   return (
     PUBLIC_ROUTES.has(pathname) ||
